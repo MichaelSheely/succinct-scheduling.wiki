@@ -14,8 +14,8 @@ I am excited about trying to make the language integrate with existing calendar 
 
 The essential gap I am trying to bridge is that of language. I hope to provide users with a better way of expressing their schedules, to satisfy two specific goals:
 
-    Less redundancy: No need to paint the same pattern over multiple weeks.
-    More detailed information: Can specify a range of availability rather than a binary variable for each time slot.
+* Less redundancy: No need to paint the same pattern over multiple weeks.
+* More detailed information: Can specify a range of availability rather than a binary variable for each time slot.
 
 A simple calendar or WhenIsGood does not allow for this level of expressiveness. An user actually writing text (such as in the email scenario) does allow for arbitrarily high expressivenes, but would then shift the burden of interpreting users' availability onto another user (the organizer). My language hopes to reach in the middle, allowing greater expressiveness than other common scheduling tools, without shifting the burden of interpreting this extra information onto the user.
 
