@@ -12,7 +12,14 @@ I want to ensure that it is intuitive enough for those without a programming bac
 
 ## Implementation plan
 
-Writing sample programs in Prolog, Scala, and Python.  Design internal representation.
+Writing sample programs in Prolog, Scala, and Python.  Design internal representation.  Work on parsing the
+
+Definitely an external DSL, since I have a very specific idea in mind of what the syntax should look like.
 
 ## Contingency plan
 
+There are several things I would like to include that are currently set to be "stretch goals".
+ * Reading from a google calendar.
+ * Implementing a constraint satisfaction program to find the best meeting time from many inputs.
+ * Some of the extra syntax / semantic features ("except" and "one_hour_of").
+ * Graphical display of what the user input as part of what a program does when run.
