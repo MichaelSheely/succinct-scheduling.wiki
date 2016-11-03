@@ -1,3 +1,9 @@
-Critique by: _replace with your name_
+Critique by: Julien Chien
 
-_replace with critique_
+First, I like how our projects are in the same/similar domains!
+
+For your language evaluation, how will you ensure that the language is "easy to use and understand"? Does that mean you might change it through testing, and to what degree are you willing to change that? I think you it's important to mold the language to the usage patterns of your potential users, but it is important not to deviate too much from your own thinking (or else is it still yours?) - important to keep in mind!
+
+I share your excitement about making our languages integrate with existing calendar/planning frameworks and the thought that will have to go into that. It is a very interesting domain that you never really think about until you start on something like this. For me, how I store the information from user input will decide how easily it is to construct a query on a calendar. Besides integrating with .ics files for users that do not want to use your DSL, what else would you do with .ics files / integrating with GCal and iCal in general? 
+
+Also, I'm a little confused about what your program does when it is being run. Does it take multiple inputs from multiple people or .ics files and generate times that are best for everyone? Or is it just a way to describe your schedule, so after you input some preferences and days, it outputs times that you can share with others? I know you're trying to improve how people can express their schedules, but will your DSL act as a way to consolidate all those things? Or will it produce an .ics file? A little more detail on that in your project description would help a lot!
