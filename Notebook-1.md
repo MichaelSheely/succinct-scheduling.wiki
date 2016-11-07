@@ -28,6 +28,8 @@ This does, of course beg the question, what exactly **is** optimal, see the ques
 
 ## Questions
 
+**What is the most pressing issue for your project? What design decision do you need to make, what implementation issue are you trying to solve, or how are you evaluating your design and implementation?**
+
 One of the most pressing concerns for my project right now is that I need to make sure 
 I understand exactly what will be happening during the constraint satisfaction section
 of the program's run.  I think it is clear that if there are sufficient time slots to
@@ -45,5 +47,13 @@ just cut this consideration in favor of more complete implementation of the desi
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+I am hoping they can determine if I have any areas that seem vague or not fully sketched out in
+terms of actual implementation.  One of the ones I am thinking of is how to best represent
+conditional freedom.  Is there a way to fit this into the matrix themed internal representation?
+I haven't been able to figure it out so far, but I think if I can use references to other times,
+it will be doable.
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+This week was a bit light, I probably only spent 4 - 6 hours working on the project this week.
