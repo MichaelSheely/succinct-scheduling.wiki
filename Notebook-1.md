@@ -24,11 +24,23 @@ correct results from their input file.  The second thing which happens when a
 program runs is that it can be used to aggregate the schedules from multiple individuals
 and solve the constraint satisfaction problem to find an optimal time for the meeting.
 
+This does, of course beg the question, what exactly **is** optimal, see the questions below.
+
 ## Questions
 
-**What is the most pressing issue for your project? What design decision do
-you need to make, what implementation issue are you trying to solve, or how
-are you evaluating your design and implementation?**
+One of the most pressing concerns for my project right now is that I need to make sure 
+I understand exactly what will be happening during the constraint satisfaction section
+of the program's run.  I think it is clear that if there are sufficient time slots to
+satisfy the number of meeting times requested by the organizer, it should present those
+times.
+
+However, in the case of no clear meeting time that everyone can make, it should also
+be able to provide a reasonable meeting time, one definition of optimality would be to minimize
+the badness of meeting times over all individuals, however this does not account for the "spoiler
+effect" in which someone overstates the badness of all of their times.  So perhaps we should
+optimize to minimize badness for the individuals with a lower total "badness".  This may be 
+spending too much time considering the best way to do constraint satisfaction though, so I may
+just cut this consideration in favor of more complete implementation of the desired syntax.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
