@@ -14,12 +14,15 @@ or to find usability issues, rather than a place to perfect the existing design.
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+It was also helpful to hear that I had not clearly described the two steps of
+what happens when a program runs.  There are two modes in which the input of
+users can be interpreted.  The input can be provided in a purely data-interpretation
+context, in which it is simply the part of the implementation to parse
+the input of the user into a schedule of availabilities. This could allow them
+to share their schedule, or to simply verify that the program is parsing the
+correct results from their input file.  The second thing which happens when a
+program runs is that it can be used to aggregate the schedules from multiple individuals
+and solve the constraint satisfaction problem to find an optimal time for the meeting.
 
 ## Questions
 
