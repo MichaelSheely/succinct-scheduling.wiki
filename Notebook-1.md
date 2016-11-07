@@ -2,13 +2,15 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+I worked a bit on getting both Prolog and Rust up and running so I could do some 
+preliminary work for testing the IR and parsing respectively.
+
+I found the critique very useful, since it is tempting to change the design according
+to the whims of feedback, but it is good to be reminded that my somewhat simple
+design of `day` `:` `freedoms` is clear and concise and would be a shame to lose.
+Thus I think I have scaled back the extent to which my user testing will affect
+my redesign, setting it primarily as a place to expose glaring flaws in my design
+or to find usability issues, rather than a place to perfect the existing design.
 
 ## Description
 
