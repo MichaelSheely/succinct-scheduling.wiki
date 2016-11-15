@@ -1,5 +1,11 @@
 # Design notebook entry
 
+Good feedback from 11/14 studio:
+ * Checking days, too many keypresses
+ * Partially overlapping times
+ * Busy for an entire day shorthand
+ * Space tolerance / sensitivity
+
 ## Last week's critique
 
 **TODO:** Fill in this part with a summary and reflection on the critque you
