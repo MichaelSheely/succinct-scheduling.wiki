@@ -44,8 +44,9 @@ I think the most pressing decision is currently how to integrate the "planner"
 into the DSL. Currently, I'm just about done with the section in which
 users describe their availability, what remains is how the leader will describe
 the domain of potential times, during which the meeting(s) could feasibly take
-place.  I also need to implement the algorithm for finding the best time(s)
-to meet given the inputs and the overall constraints.
+place.  I also need to allow for greater granularity in reporting times and then
+implement the algorithm for finding the best time(s) to meet given the inputs 
+and the overall constraints.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
