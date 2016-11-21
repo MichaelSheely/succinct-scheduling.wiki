@@ -8,9 +8,11 @@ I was definitely pleased with the way users sometimes forgot to leave spaces aro
 
 Some of the great feedback I received from the November 14 studio class:
  * Specifying a day required too many keypresses
- * Make sure you handle partially overlapping times (such as the conflicting free(11:30am - 12:30pm) and busy(12:00pm - 1pm) )
  * Want a shorthand for if you are busy for an entire day
  * Importance of whitespace insensitivity
+ * Make sure partially overlapping times are handled, such as:
+    * free(11:30am - 12:30pm) 
+    * busy(12:00pm - 1pm) )
 
 Outside of the studio class, the primary complaint was that the requirement to use parenthesis with a function call-like syntax was annoying, they shouldn't be needed or at least they should be optional.
 
