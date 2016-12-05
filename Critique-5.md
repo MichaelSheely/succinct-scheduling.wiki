@@ -1,3 +1,2 @@
-Critique by: _replace with your name_
+Critique by: Julien Chien
 
-_replace with critique_
