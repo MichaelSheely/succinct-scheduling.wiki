@@ -14,7 +14,9 @@ The first option places an undue burden on the organizer; they must sift through
 
 Perhaps this is a decent method of data entry for a randomly generated schedule, but our schedules are not random, they have much more structure, similarity between days and patterns of freedom and occupation.  From this conception the idea for my DSL was born, that users should still be able express themselves easily while a computer can still do the manual work of looking over every time to see how many people are available.
 
-[//]: # (This may be the most platform independent comment) Introduction: Describe your domain and motivate the need for a DSL (i.e., how could domain-experts use and benefit from a DSL?). What is the essence of your language, and why is it a good language for this domain?
+<!---
+Introduction: Describe your domain and motivate the need for a DSL (i.e., how could domain-experts use and benefit from a DSL?). What is the essence of your language, and why is it a good language for this domain?
+-->
 
 Note: Your project description can serve as a good first draft of the introduction.
 
