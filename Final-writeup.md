@@ -83,7 +83,7 @@ Mon, Tues:
 Wednesday:
   free 11am - 2pm
 ```
-`calendar.ics`: Not shown, but linked to [here](https://raw.githubusercontent.com/MichaelSheely/succinct-scheduling/master/calendar.ics).
+`calendar.ics`: Not shown, but linked to [here](https://raw.githubusercontent.com/MichaelSheely/succinct-scheduling/master/calendar.ics).  I created this using google calendar and then selected export.
 
 This results in the following output:
 ```
@@ -109,9 +109,15 @@ Wednesday at 1:00pm has 2 people free!
 Describe your implementation. In particular, answer the following questions:
 -->
 
-What host language did you use (i.e., in what language did you implement your DSL)? Why did you choose this host language (i.e., why is it well-suited for your language design)?
-Is yours an external or an internal DSL (or some combination thereof)? Why is that the right design?
-Provide an overview of the architecture of your language: front, middle, and back-end, along with any technologies used to implement these components.
-"Parsing": How does your DSL take a user program and turn it into something that can be executed? How do the data and control structures of your DSL connect to the underlying semantic model?
-Intermediate representation: What data structure(s) in the host language do you use to represent a program in your DSL?
-Execution: How did you implement the computational model? Describe the structure of your code and any special programming techniques you used to implement your language. In particular, how do the semantics of your host language differ from the semantics of your DSL?
+I made use of Rust.  I chose it because it is a new language with lots of support for different paradigms and I wanted to learn how to use a macro only parsing library (what an adventure!).  The primary reason for my choice was because I wanted to learn rust better, but that doesn't mean it was a bad decision for my project.  The collections and string libraries are intuitive and have useful built in functionalities.
+
+My DSL was certainly an external DSL because I wanted to design my own grammar to get complete control over the different ways the user could input their schedule.  I was not willing to put up with the syntax restrictions of existing programming languages, so it was clear that I should use a general purpose programming language to describe and parse the grammar without its syntax getting in the way of what I wanted users to be able to express.
+
+One of the key areas in which the semantics of my host language differ from my DSL is that Rust is very tough about memory.  There is a strict type system in place and the language enforces certain requirements based on compile time information to ensure memory safety.  My DSL, on the other hand is not concerned with any such practical matters, but is entirely an abstraction of one's schedule.
+
+The front end of my language is nothing fancy, a simple text based interface allows input and output.  I tried to leave things modular to increase extensibility in the future and there are some particular examples of this:
+ * I have a single "display" function which currently just prints out lines of text representing the result, but this could easily be transformed into a function which provides a graphical or visual representation of the result, perhaps even color coded!
+ * The actual algorithm is simply a brute force iteration through every time slot (affordable because there's only one week to consider) but this function could be substituted with another which performs a more interesting algorithm, perhaps even taking into account the badness scores and the overall availability of users.
+ * While the language doesn't currently use the `badness` (how good or bad the timeslot is rather than a binary yes/no) or the `except` clause which allows user to specify a certain date which is an exception of the rest of their weekly schedule, they are present in the source code and enabling their functionality could be a fun extension to the project.
+
+The internal representation is a series of structures with minimal member functions.  And the back end of my language involves all the parsing which goes on to turn both an `.ics` document and the user provided text file into an internal representation upon which the algorithm operates.
