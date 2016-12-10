@@ -37,11 +37,13 @@ I spent much of the last chunk of my time working on successfully integrating my
 
 As I mentioned before, WhenIsGood is a DSL in the same domain as my language.  WhenIsGood is certainly easier to pick up.  However, I think that with practice, it may be faster to fill out a text file in my language than it is to paint over the specific set of squares in a WhenIsGood grid, and certainly less mind numbing.
 
-## Example program(s)
+## Example program
 
 Provide one or more examples that give the casual reader a good sense of your language. Include inputs and outputs. Think of this section as "Tutorial By Example". You might combine this section with the previous one, i.e., use examples to help describe your language.
 
 Here is an example program written in the language which highlights some of syntactic variation in the language:
+`schedule.txt`:
+
 ```
 Monday, Tuesday:
   free 10am, 1pm
@@ -60,9 +62,52 @@ From 10:00am - 1:00pm on Tuesday.
 From 2:00pm - 3:00pm on Tuesday.
 From 1:00pm - 5:00pm on Monday.
 ```
-Which allow the user to ensure that they entered the correct data.
 
-Language implementation: Describe your implementation. In particular, answer the following questions:
+Below we have three different schedules and
+Which allow the user to ensure that they entered the correct data:
+
+`schedule.txt`:
+```
+Monday, Tuesday:
+  free 10am, 1pm
+  free(2pm, 3pm)
+Monday:
+  free 1pm - 5pm
+```
+
+`schedule2.txt`:
+```
+Mon, Tues:
+  free  1pm - 2pm
+  free 4pm, 5pm except 12/5/16
+Wednesday:
+  free 11am - 2pm
+```
+`calendar.ics`: Not shown, but linked to [here](https://raw.githubusercontent.com/MichaelSheely/succinct-scheduling/master/calendar.ics).
+
+This results in the following output:
+```
+Please enter the range of times (for example "9am - 5pm") over which we will try to find overlapping avalability.
+>> 11am 6pm
+How many individuals must be present for you to want to see that timeslot?
+>> 2
+Reading calendar.ics
+Reading schedule2.txt
+Reading schedule.txt
+Monday at 1:00pm has 3 people free!
+Monday at 12:00am has 2 people free!
+Monday at 2:00pm has 2 people free!
+Monday at 4:00pm has 2 people free!
+Tuesday at 2:00pm has 2 people free!
+Wednesday at 12:00am has 2 people free!
+Wednesday at 1:00pm has 2 people free!
+```
+
+## Language implementation: 
+
+<!---
+Describe your implementation. In particular, answer the following questions:
+-->
 
 What host language did you use (i.e., in what language did you implement your DSL)? Why did you choose this host language (i.e., why is it well-suited for your language design)?
 Is yours an external or an internal DSL (or some combination thereof)? Why is that the right design?
