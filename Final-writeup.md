@@ -39,8 +39,6 @@ As I mentioned before, WhenIsGood is a DSL in the same domain as my language.  W
 
 ## Example program
 
-Provide one or more examples that give the casual reader a good sense of your language. Include inputs and outputs. Think of this section as "Tutorial By Example". You might combine this section with the previous one, i.e., use examples to help describe your language.
-
 Here is an example program written in the language which highlights some of syntactic variation in the language:
 `schedule.txt`:
 
